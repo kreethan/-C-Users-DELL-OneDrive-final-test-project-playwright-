@@ -1,0 +1,45 @@
+{
+  "existingUser":
+ {
+    "email": "karthickm1488@gmail.com",
+    "password": "Karthi@143"
+  },
+
+  "wrongPassword": "hrwgrseyxegsezxyi",
+  "newUser":
+  {
+    "firstName": "Karthick",
+    "lastName": "M",
+    "password": "Karthi@143"
+  },
+
+  "address": 
+  {
+    "firstName": "Karthick",
+    "lastName": "M",
+    "country": "India",
+    "city": "Chennai",
+    "address1": "c1 pushpa nagar,Nungambakkam",
+    "zip": "600034",
+    "phone": "9176751758"
+  },
+
+  "card":
+   {
+    "type": "Visa",
+    "holder": "karthik",
+    "number": "4121510020747030",
+    "month": "01",
+    "year": "2027",
+    "code": "1114"
+  },
+
+  "products": 
+  {
+    "laptop": "14.1-inch Laptop",
+    "book": "Health Book",
+    "belt": "Casual Golf Belt",
+    "jeans": "Blue Jeans"
+  }
+}
+

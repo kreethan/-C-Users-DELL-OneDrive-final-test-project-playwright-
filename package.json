@@ -1,0 +1,30 @@
+{
+  "name": "final-test-project-playwright",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "allure:generate": "allure generate allure-results --clean -o allure-report",
+    "allure:open": "allure open allure-report"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12",
+    "allure-commandline": "^2.46.2",
+    "allure-playwright": "^3.16.0"
+  },
+  "directories": {
+    "test": "tests"
+  },
+  "dependencies": {
+    "allure": "^3.34.1",
+    "playwright": "^1.66.1",
+    "playwright-core": "^1.66.1",
+    "undici-types": "^8.9.0"
+  }
+}
